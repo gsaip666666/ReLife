@@ -1,0 +1,21 @@
+class: ConnectionRequest
+table: connection_request
+fields:
+  listingId: int
+  providerId: int
+  requesterId: int
+  status: String
+  pickupWindow: String
+  initialMessage: String
+  providerConfirmedComplete: bool
+  requesterConfirmedComplete: bool
+  completedAt: DateTime?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  connection_listing_idx:
+    fields: listingId
+  connection_provider_idx:
+    fields: providerId
+  connection_requester_idx:
+    fields: requesterId

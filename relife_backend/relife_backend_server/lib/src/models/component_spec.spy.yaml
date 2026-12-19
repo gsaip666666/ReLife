@@ -1,0 +1,14 @@
+class: ComponentSpec
+table: component_spec
+fields:
+  listingId: int
+  specKey: String
+  specLabel: String
+  specValue: String
+  numericValue: double?
+  unit: String?
+indexes:
+  component_spec_listing_idx:
+    fields: listingId
+  component_spec_key_idx:
+    fields: specKey

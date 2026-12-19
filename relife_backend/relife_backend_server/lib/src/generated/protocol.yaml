@@ -1,0 +1,39 @@
+auth:
+  - register:
+  - signIn:
+  - signOut:
+  - me:
+  - requestVerificationCode:
+  - verifyContactCode:
+  - updateProfile:
+connection:
+  - createConnectionRequest:
+  - listConnections:
+  - getConnectionDetail:
+  - respondToRequest:
+  - sendMessage:
+  - confirmCompletion:
+  - cancelConnection:
+listing:
+  - getCategories:
+  - uploadPhoto:
+  - getPhotoBytes:
+  - analyzeScannedComponent:
+  - createListing:
+  - updateListingStatus:
+  - deleteListing:
+  - getMyListings:
+  - getListingDetail:
+  - searchListings:
+trust:
+  - getProviderProfile:
+  - submitReview:
+  - reportEntity:
+  - blockUser:
+  - unblockUser:
+  - getBlockedUsers:
+  - getModerationQueue:
+  - resolveReport:
+  - setIdentityVerified:
+greeting:
+  - hello:

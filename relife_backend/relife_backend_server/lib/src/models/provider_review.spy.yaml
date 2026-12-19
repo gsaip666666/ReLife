@@ -1,0 +1,16 @@
+class: ProviderReview
+table: provider_review
+fields:
+  connectionId: int
+  listingId: int
+  reviewerId: int
+  revieweeId: int
+  rating: int
+  feedback: String
+  createdAt: DateTime
+indexes:
+  provider_review_unique_idx:
+    fields: connectionId, reviewerId
+    unique: true
+  provider_review_reviewee_idx:
+    fields: revieweeId

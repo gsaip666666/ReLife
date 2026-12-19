@@ -1,0 +1,14 @@
+class: UserSession
+table: user_session
+serverOnly: true
+fields:
+  userId: int
+  tokenHash: String
+  expiresAt: DateTime
+  createdAt: DateTime
+indexes:
+  user_session_token_idx:
+    fields: tokenHash
+    unique: true
+  user_session_user_idx:
+    fields: userId

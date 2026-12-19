@@ -1,0 +1,10 @@
+class: ListingCardDto
+fields:
+  listing: ComponentListing
+  owner: PublicUserDto
+  specs: List<ComponentSpec>
+  photoPaths: List<String>
+  distanceKm: double?
+  compatibilityVerdict: String?
+  matchScore: int?
+  matchReasons: List<String>

@@ -1,0 +1,16 @@
+class: ModerationReport
+table: moderation_report
+fields:
+  reporterId: int
+  targetUserId: int?
+  targetListingId: int?
+  reason: String
+  details: String
+  status: String
+  resolutionNote: String?
+  resolvedByUserId: int?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  moderation_report_status_idx:
+    fields: status

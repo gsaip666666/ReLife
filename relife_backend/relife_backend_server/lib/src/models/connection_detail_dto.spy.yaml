@@ -1,0 +1,13 @@
+class: ConnectionDetailDto
+fields:
+  connection: ConnectionRequest
+  listingTitle: String
+  listingCategoryKey: String
+  listingPricingType: String
+  listingPriceInr: int
+  listingStatus: String
+  provider: PublicUserDto
+  requester: PublicUserDto
+  messages: List<ConnectionMessage>
+  canReview: bool
+  hasReviewed: bool

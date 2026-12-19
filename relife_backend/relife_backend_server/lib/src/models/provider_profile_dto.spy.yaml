@@ -1,0 +1,5 @@
+class: ProviderProfileDto
+fields:
+  user: PublicUserDto
+  reviews: List<ReviewDto>
+  activeListings: List<ListingCardDto>

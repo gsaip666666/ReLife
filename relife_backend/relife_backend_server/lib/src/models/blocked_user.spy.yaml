@@ -1,0 +1,10 @@
+class: BlockedUser
+table: blocked_user
+fields:
+  blockerId: int
+  blockedUserId: int
+  createdAt: DateTime
+indexes:
+  blocked_user_unique_idx:
+    fields: blockerId, blockedUserId
+    unique: true

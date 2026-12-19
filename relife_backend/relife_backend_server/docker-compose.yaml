@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: relife_backend
+      POSTGRES_PASSWORD: "k5G2dFfoGa1GvUeCkpG3o7Wc-6ewN6lA"
+    volumes:
+      - relife_backend_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: relife_backend_test
+      POSTGRES_PASSWORD: "S1WlkasDH7QCVHP8ODfkJnYNpelEJ54n"
+    volumes:
+      - relife_backend_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  relife_backend_data:
+  relife_backend_test_data:

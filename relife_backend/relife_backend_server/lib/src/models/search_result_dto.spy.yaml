@@ -1,0 +1,7 @@
+class: SearchResultDto
+fields:
+  items: List<ListingCardDto>
+  totalCount: int
+  page: int
+  pageSize: int
+  hasMore: bool

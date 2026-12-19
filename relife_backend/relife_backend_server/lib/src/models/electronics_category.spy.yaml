@@ -1,0 +1,12 @@
+class: ElectronicsCategory
+table: electronics_category
+fields:
+  key: String
+  label: String
+  shortLabel: String
+  description: String
+  displayOrder: int
+indexes:
+  electronics_category_key_idx:
+    fields: key
+    unique: true

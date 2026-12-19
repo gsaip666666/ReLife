@@ -1,0 +1,5 @@
+class: PhotoUploadResultDto
+fields:
+  storagePath: String
+  fileName: String
+  sizeBytes: int

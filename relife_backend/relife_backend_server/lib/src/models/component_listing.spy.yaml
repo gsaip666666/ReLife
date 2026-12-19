@@ -1,0 +1,30 @@
+class: ComponentListing
+table: component_listing
+fields:
+  ownerId: int
+  listingType: String
+  status: String
+  title: String
+  description: String
+  categoryKey: String
+  condition: String
+  quantity: int
+  unit: String
+  pricingType: String
+  priceInr: int
+  locality: String
+  city: String
+  latitude: double
+  longitude: double
+  pickupNotes: String
+  tagsCsv: String
+  primaryPhotoPath: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  component_listing_owner_idx:
+    fields: ownerId
+  component_listing_category_idx:
+    fields: categoryKey
+  component_listing_status_idx:
+    fields: status

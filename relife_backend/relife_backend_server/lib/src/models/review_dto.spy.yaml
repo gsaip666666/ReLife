@@ -1,0 +1,9 @@
+class: ReviewDto
+fields:
+  id: int
+  connectionId: int
+  reviewerId: int
+  reviewerName: String
+  rating: int
+  feedback: String
+  createdAt: DateTime

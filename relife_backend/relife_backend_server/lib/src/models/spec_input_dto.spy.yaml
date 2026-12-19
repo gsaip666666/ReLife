@@ -1,0 +1,7 @@
+class: SpecInputDto
+fields:
+  specKey: String
+  specLabel: String
+  specValue: String
+  numericValue: double?
+  unit: String?

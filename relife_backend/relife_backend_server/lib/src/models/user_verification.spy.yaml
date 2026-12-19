@@ -1,0 +1,15 @@
+class: UserVerification
+table: user_verification
+serverOnly: true
+fields:
+  userId: int
+  channel: String
+  target: String
+  codeHash: String
+  expiresAt: DateTime
+  verifiedAt: DateTime?
+  attempts: int
+  createdAt: DateTime
+indexes:
+  user_verification_user_idx:
+    fields: userId

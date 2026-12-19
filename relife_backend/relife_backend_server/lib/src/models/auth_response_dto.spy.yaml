@@ -1,0 +1,5 @@
+class: AuthResponseDto
+fields:
+  token: String
+  user: PublicUserDto
+  verificationHint: String?

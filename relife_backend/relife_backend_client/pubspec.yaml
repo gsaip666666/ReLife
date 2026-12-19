@@ -1,0 +1,8 @@
+name: relife_backend_client
+description: Generated Serverpod client for RELIFE backend.
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  serverpod_client: 4.2.0

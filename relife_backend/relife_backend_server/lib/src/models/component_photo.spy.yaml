@@ -1,0 +1,13 @@
+class: ComponentPhoto
+table: component_photo
+fields:
+  listingId: int
+  storagePath: String
+  fileName: String
+  mimeType: String
+  sizeBytes: int
+  displayOrder: int
+  createdAt: DateTime
+indexes:
+  component_photo_listing_idx:
+    fields: listingId

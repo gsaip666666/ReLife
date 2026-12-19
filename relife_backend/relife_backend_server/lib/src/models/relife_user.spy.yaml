@@ -1,0 +1,29 @@
+class: RelifeUser
+table: relife_user
+serverOnly: true
+fields:
+  email: String
+  phone: String?
+  passwordHash: String
+  passwordSalt: String
+  name: String
+  bio: String
+  organization: String
+  role: String
+  accountIntent: String
+  locality: String
+  city: String
+  latitude: double
+  longitude: double
+  interestsCsv: String
+  isContactVerified: bool
+  isIdentityVerified: bool
+  averageRating: double
+  reviewCount: int
+  completedExchanges: int
+  isSuspended: bool
+  createdAt: DateTime
+indexes:
+  relife_user_email_idx:
+    fields: email
+    unique: true

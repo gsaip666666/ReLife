@@ -1,0 +1,21 @@
+class: PublicUserDto
+fields:
+  id: int
+  name: String
+  organization: String
+  bio: String
+  role: String
+  accountIntent: String
+  locality: String
+  city: String
+  latitude: double
+  longitude: double
+  interestsCsv: String
+  isContactVerified: bool
+  isIdentityVerified: bool
+  averageRating: double
+  reviewCount: int
+  completedExchanges: int
+  createdAt: DateTime
+  authorizedEmail: String?
+  authorizedPhone: String?

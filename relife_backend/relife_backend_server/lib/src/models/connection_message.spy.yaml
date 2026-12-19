@@ -1,0 +1,12 @@
+class: ConnectionMessage
+table: connection_message
+fields:
+  connectionId: int
+  senderId: int
+  senderName: String
+  body: String
+  isSystem: bool
+  sentAt: DateTime
+indexes:
+  connection_message_conn_idx:
+    fields: connectionId

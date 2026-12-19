@@ -1,0 +1,6 @@
+class: ScanSuggestionDto
+fields:
+  suggestedTitle: String
+  suggestedCategoryKey: String
+  suggestedSpecs: Map<String, String>
+  confidenceNote: String
